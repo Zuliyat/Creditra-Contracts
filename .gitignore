@@ -7,7 +7,6 @@
 # Sub-workspace lock files (e.g. contracts/creditra-credit/Cargo.lock) are
 # committed too, so no `Cargo.lock` rule appears here either.
 **/*.rs.bk
-.env
 /coverage
 test_snapshots/
 *.proptest-regressions
@@ -15,7 +14,6 @@ test_snapshots/
 **/*.profraw
 /docs/superpowers/
 /.remember/
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -25,3 +23,5 @@ verify_preservation_baseline.exe
 verify_preservation_baseline.pdb
 *.wasm
 .aider*
+config.bat
+node_modules
